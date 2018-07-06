@@ -99,8 +99,7 @@ In order to manage these risks a number of risk management protocols have been i
 
 ## Wireframe:
 
-![](/Users/richy/Documents/Homepage.png)
-(main page/ user profile page)
+![main page/ user profile page](https://github.com/SummerProgram2018/ReadR/blob/master/images/main.png)
 
 ### Main page:
 * Search book names, location or other usernames through the search bar
@@ -124,8 +123,7 @@ In order to manage these risks a number of risk management protocols have been i
 * Message other users through the top right icon
 * Access main page or log out through the top left icon
 
-![](/Users/richy/Documents/Homepage.png)
-(Book profile/map page)
+![Book profile/map page](https://github.com/SummerProgram2018/ReadR/blob/master/images/profile.png)
 
 ### Book profile page:
 * View book rating
