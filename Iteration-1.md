@@ -4,30 +4,30 @@ The project aims to deliver a platform that allows users to trade books between 
 ### Team Roles
 Each member of the team will facilitate one of the core aspects of the project. Roles are divided based on a team members skills and familiarity with software/business tools and, or experience. The following is a brief outline of the role distribution for the first iteration of the project:
 * Daniel (backend development)
-* * Authentication (login/signup)
-* * Cloud services:
-* * * Database
-* * * Messaging
-* * * File upload/download
-* * Location services (maps/geofencing)
+** Authentication (login/signup)
+** Cloud services:
+*** Database
+*** Messaging
+*** File upload/download
+** Location services (maps/geofencing)
 * Celine (full-stack development)
-* * Internal currency management
-* * “Trading” storyboarding
+** Internal currency management
+** “Trading” storyboarding
 * Richy (backend development)
-* * Community model development
-* * Barcode scanning
-* * Gamification elements (achievements, etc.)
+** Community model development
+** Barcode scanning
+** Gamification elements (achievements, etc.)
 * James (full-stack development)
-* * Recommendations
-* * Events model
+** Recommendations
+** Events model
 * Bruce (frontend/marketing development)
-* * UI design
-* * Distribution plan
-* * Team management
-* * Business plan
+** UI design
+** Distribution plan
+** Team management
+** Business plan
 * Sunni (frontend/graphics development)
-* * Graphics development
-* * UI implementation
+** Graphics development
+** UI implementation
 
 ### Task management:
 Task allocations and project tracking will be managed using the web service trello. The project will employ an Agile Model Driven Development (AMDD) process to scope and complete the process. The model was chosen to help manage the tight time frame and deliver a “bare minimum” level of functionality from the end product.
@@ -41,26 +41,26 @@ Task allocations and project tracking will be managed using the web service trel
 # Discussion
 Define the project scope and core functionality.
 * Login/signup
-* * Users need to be to able access the app using their own personal profile or be able to generate one on start up.
+** Users need to be to able access the app using their own personal profile or be able to generate one on start up.
 * Locations/Maps
-* * Users are able to locate other users based on proximity and see the “generally” nearby users on a map interface.
+** Users are able to locate other users based on proximity and see the “generally” nearby users on a map interface.
 * Database
-* * Users need to be able save and store current information and user state. This includes current books profile status and location. 
-* * As an extension of the basic database users will need to upload images of their books and view the images of others.
+** Users need to be able save and store current information and user state. This includes current books profile status and location. 
+** As an extension of the basic database users will need to upload images of their books and view the images of others.
 * Communication
 * * Users will be able to privately communicate with one another through the app in real time allowing them to organize meetings and exchanges.
 * User profiles – community elements
-* * User profiles will be set up with a number of features that allow users to build a community. Profiles will contain elements like gender, likes/dislikes, favorite books, status and current mood.
+** User profiles will be set up with a number of features that allow users to build a community. Profiles will contain elements like gender, likes/dislikes, favorite books, status and current mood.
 * Barcode scanning
-* * Users can scan images to uniquely identify books.
+** Users can scan images to uniquely identify books.
 * Recommendations
-* * The app will be able to suggest recommendation based on what the user has read/liked in the past.
+** The app will be able to suggest recommendation based on what the user has read/liked in the past.
 * Internal currency management
-* * The leveraging system used to facilitate lending.
+** The leveraging system used to facilitate lending.
 * Sharing storyboarding
-* * Timelining basic elements into a synced process: find, lend, return 
+** Timelining basic elements into a synced process: find, lend, return 
 * UI design
-* * A basic user interface to improve the overall appeal of the app (App doesn’t look like garbage)
+** A basic user interface to improve the overall appeal of the app (App doesn’t look like garbage)
 
 # Conclusions:
 Roles will be divided through the Trello. Task due dates are flexible but should be completed as soon as possible. The IDE to be used: Android Studio, can be downloaded through the android site (does not require VPN). The database platform to be used: Firebase, can be viewed from the Firebase site (requires VPN, google product). Testing of the application can be performed either through the Android Studio emulator or a physical mobile device (with google play service/ play store).
