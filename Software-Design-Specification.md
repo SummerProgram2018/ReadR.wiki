@@ -95,23 +95,3 @@ In order to manage these risks a number of risk management protocols have been i
 * Semi-private repository - to minimise industrial espionage
 * Encoded/restricted database access
 * Insurance/security deposit required by traders 
-
-## Use cases
-
-### Use case 1
-Student wants to buy a textbook for class, they can search for the book using ReadR by searching for the title and author of the book. From there they can see people nearby who have the book and arrange to purchase it from another user using the BookCoin currency. After the transaction they write a positive review of the other user to help show that they are trustworthy.
-
-### Use case 2
-Book reading hobbyist is interested but doesn’t know which specific book they want. They look at the profiles of nearby users who have similar book interests to meet new people they would get along with. They can then arrange to meet with the other user to trade books and set up a new weekly event in the app. Other nearby users can now see this new event in their home screens and participate. This adds to the number of books that can be traded.
-
-### Use case 3
-A recent graduate is looking sell their university books to start paying off their uni debt. They add all of their textbooks and novels on their profile to the “owned” list by scanning the barcodes. After a few hours they start getting messages from other users interested in the books. They arrange a place to carry out the transaction and complete it using BookCoin. They are then able to cash out their BookCoin to AUD.
-
-### Use case 4
-A book collector wants to lend out his books to make some money and help someone else be able to read a book that they don’t own. They arrange a transaction for the borrower to have the book for 1 month. The book is returned with the front cover ripped off. The borrower is charged the purchase price of the book and receives an incident note on their profile.
-
-## Environmental Requirements
-GPS visibility for some functionalities
-
-## Hardware Requirements
-Android phone, OS x+, x MB free space
