@@ -25,7 +25,7 @@ Each member of the team will facilitate one of the core aspects of the project. 
     * Distribution plan
     * Team management
     * Business plan
-* Sunni (frontend/graphics development)
+* Sunny (frontend/graphics development)
     * Graphics development
     * UI implementation
 
