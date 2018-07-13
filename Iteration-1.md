@@ -4,7 +4,7 @@ The project aims to deliver a platform that allows users to trade books between 
 # Team Roles
 Each member of the team will facilitate one of the core aspects of the project. Roles are divided based on a team members skills and familiarity with software/business tools and, or experience. The following is a brief outline of the role distribution for the first iteration of the project:
 * Daniel (backend development)
-* Authentication (login/signup)
+    * Authentication (login/signup)
     * Cloud services:
         * Database
         * Messaging
@@ -13,10 +13,10 @@ Each member of the team will facilitate one of the core aspects of the project. 
 * Celine (full-stack development)
     * Internal currency management
     * “Trading” storyboarding
+    * UI Implementation
 * Richy (backend development)
     * Community model development
-    * Barcode scanning
-    * Gamification elements (achievements, etc.)
+    * Search system
 * James (full-stack development)
     * Recommendations
     * Events model
@@ -60,7 +60,7 @@ Define the project scope and core functionality.
 * Sharing storyboarding
     * Timelining basic elements into a synced process: find, lend, return 
 * UI design
-    * A basic user interface to improve the overall appeal of the app (App doesn’t look like garbage)
+    * A basic user interface to improve the overall appeal of the app 
 
 #### Conclusions:
 Roles will be divided through the Trello. Task due dates are flexible but should be completed as soon as possible. The IDE to be used: Android Studio, can be downloaded through the android site (does not require VPN). The database platform to be used: Firebase, can be viewed from the Firebase site (requires VPN, google product). Testing of the application can be performed either through the Android Studio emulator or a physical mobile device (with google play service/ play store).
