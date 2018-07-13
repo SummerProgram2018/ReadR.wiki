@@ -138,7 +138,7 @@ In order to manage these risks a number of risk management protocols have been i
 * Message other users through the top right icon
 * Access main page, user profile page or log out through the top left icon
 
-![](https://github.com/SummerProgram2018/ReadR/blob/master/images/trade.png)
+![](https://github.com/SummerProgram2018/ReadR/blob/master/images/trade.jpg)
 
 ## User Manual
 * [[User Manual]]
