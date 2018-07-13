@@ -46,7 +46,8 @@ Book reading hobbyist is interested but doesn’t know which specific book they 
 A recent graduate is looking sell their university books to start paying off their uni debt. They add all of their textbooks and novels on their profile to the “owned” list. After a few hours they start getting messages from other users interested in the books. They arrange a place to carry out the transaction and complete it using BookCoin. They are then able to cash out their BookCoin to AUD.
 
 ## Environmental Requirements
-GPS visibility for some functionalities
+* GPS visibility for some functionalities
+* Camera function
 
 ## Hardware Requirements
 Android phone, OS x+, x MB free space
