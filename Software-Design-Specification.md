@@ -43,7 +43,6 @@ The application will service the features mentioned previous through pages desig
 
 ### Main Page:
 * Book/location/user search
-* Show recommendation
 * Show wanted books
 
 ### User Profile Page:
@@ -55,23 +54,18 @@ The application will service the features mentioned previous through pages desig
 * User information
 * Wanted booklist
 * Owned booklist
-* Achievement list
-* Collection list
-* Notes
 
 ### Book Profile Page:
 * Book rating
 * Book information
 * Discussion board
 * Book owner
+* Link to purchase page
 
 ### Map Page:
 * Map GPS location
 * Wanted booklist
 * Books nearby
-* Event nearby
-* Create event
-* Recommendation
 
 ### Common functions:
 * Messenger 
@@ -95,3 +89,6 @@ In order to manage these risks a number of risk management protocols have been i
 * Semi-private repository - to minimise industrial espionage
 * Encoded/restricted database access
 * Insurance/security deposit required by traders 
+
+## User Manual
+* [[User Manual]]
