@@ -1,7 +1,38 @@
 # SRS - Software Requirements Specification
 ## Introduction
 ### Goal
+The project aims to deliver a platform that allows users to trade books between one another. The service will allow users to find and connect with one another using both chat based and location/GPS functionality. Users will be able to upload and share their thoughts on their current readings through both text and image formats. These features will be bundled in a mobile and light weight platform that is minimalistic and easy to use.
 ### Scope
+The application is aimed at servicing booklovers with the means to engage into a larger community and experience a wider variety of reading material. The app will accomplish this through a number of key features which will enhance the user experience and provide a base level functionality which enables users to engage within the community. These features are described below to ensure a minimum viable product:
+
+#### Adding book to wish list/owned books list:
+* Database of books
+* Barcode scanning
+* Search function - title, author, year of publish, ISBN
+
+#### Location services:
+* Find someone with the book you want
+* Find local book reading (book club) events
+
+#### Messaging:
+* Send message to other users
+* Allow blocking and reporting of users
+
+#### Currency:
+* Provides insurance and lessens liability for both parties in a transaction
+* Consistent currency which all users can use; useful for international travel
+
+#### User experience personalisation:
+* Book recommendations
+
+#### Community features:
+* Book reviews and discussion boards
+* Sort discussion by recent and highest rated comment
+
+#### Database:
+* User profiles
+* Books and discussion boards
+* Messaging service
 
 ## Use cases
 
