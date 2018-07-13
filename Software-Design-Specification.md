@@ -145,8 +145,11 @@ In order to manage these risks a number of risk management protocols have been i
 * Show bookcoin owned
 * Confirm/ cancel payment
 
-## Trading activity
-![](https://github.com/SummerProgram2018/ReadR/blob/master/images/'trading books activity.png')
+## Trading Activity
+![](https://github.com/SummerProgram2018/ReadR/blob/master/images/Trading%20books%20activity.png)
+
+## Book Search Activity
+![](https://github.com/SummerProgram2018/ReadR/blob/master/images/Finding%20books%20activity.png)
 
 ## User Manual
 * [[User Manual]]
